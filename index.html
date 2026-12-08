@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Zayed Ansari</title>
+    <title>Zayed Ansari | AI Engineer</title>
+    <meta name="description" content="Zayed Ansari, AI engineer in Mumbai. Projects in agentic machine learning, streaming fraud detection, and document question answering.">
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <style>
@@ -697,39 +698,139 @@
             .about-stats { grid-template-columns: repeat(4, 1fr); gap: 0.75rem; }
             .blog-coming-soon { padding: 2.5rem 1.5rem; }
         }
+        /* Portfolio refinements */
+        :root { --text-dim: #aab1ca; --accent: #d2b8ff; --accent-2: #a084ef; --success: #9ee3c0; --border: #2b2940; --surface: #10101b; --text: #f0edf8; }
+        html { scroll-padding-top: 92px; }
+        body { background: radial-gradient(ellipse at 75% 7%, #1d1432 0, transparent 38rem), #080911; }
+        header { background: #0a0a13f2; backdrop-filter: blur(14px); }
+        nav { max-width: 1180px; gap: 1rem; }
+        .logo { color: var(--text); text-decoration: none; font-size: 1.52rem; white-space: nowrap; }
+        .logo span { color: var(--accent); }
+        .nav-links { gap: clamp(.75rem, 2vw, 1.65rem); }
+        .nav-links a { font-size: .83rem; }
+        a:focus-visible, button:focus-visible { outline: 2px solid #decaff; outline-offset: 4px; }
+        section, .hero { max-width: 1180px; }
+        section { padding-block: 4.25rem; }
+        .hero { padding-top: 9.75rem; padding-bottom: 4.5rem; }
+        .hero-content { max-width: 860px; }
+        .hero-badge { margin-bottom: 1.4rem; color: var(--muted); }
+        .hero p { max-width: 65ch; font-size: clamp(.98rem, 2vw, 1.13rem); }
+        .gradient-text { color: #c6a3ff; background: linear-gradient(120deg,#e8d7ff,#ae91ff 68%,#ffa9e2); -webkit-background-clip:text; background-clip:text; }
+        .btn-primary { color: #17092f; background: #d7bdff; font-weight: 700; }
+        .btn-secondary { background: #171326; }
+        .section-header { margin-bottom: 1.65rem; }
+        .project-card { min-width: 0; border-radius: 17px; background: linear-gradient(160deg,#141322,#10101a); border: 1px solid #31304a; cursor: auto; padding: clamp(1.28rem, 3vw, 2.2rem); transition: border-color .2s; }
+        .project-card:hover { transform: none; border-color: #77649e; }
+        .project-card p { font-size: .95rem; }
+        .featured-project { display: grid; grid-template-columns: minmax(0,1.12fr) minmax(0,.88fr); align-items: center; gap: 1.8rem 2rem; border-color: #6a508d; background: radial-gradient(ellipse at 94% 2%, #322049 0, transparent 56%),linear-gradient(145deg,#1b152a,#11101e); }
+        .feature-copy h3 { font-size: clamp(2.25rem, 5.5vw, 4rem); line-height: 1.04; letter-spacing: -.07em; margin: .75rem 0 1rem; }
+        .feature-copy p { max-width: 62ch; }
+        .project-kicker { color: #d4bcff; font-size: .72rem; letter-spacing: .09em; font-weight: 700; display: flex; align-items: center; flex-wrap: wrap; gap: .55rem; margin-bottom: .8rem; }
+        .release-label { background: #2e2242; border: 1px solid #5d477d; color: #e4d2ff; padding: .16rem .45rem; border-radius: 5px; letter-spacing: .025em; }
+        .card-actions, .archive-links { display: flex; gap: .75rem 1.1rem; flex-wrap: wrap; }
+        .card-actions .btn { padding: .65rem .88rem; font-size: .8rem; }
+        .feature-visual { border: 1px solid #544269; border-radius: 13px; background: #0a0913; overflow: hidden; min-width: 0; }
+        .terminal-bar { background: #191326; border-bottom: 1px solid #332641; padding: .72rem .9rem; font-size: .8125rem; color: #d4c0f2; display: flex; gap: .9rem; align-items: center; letter-spacing: .13em; }
+        .terminal-dots { display: flex; gap: .3rem; }
+        .terminal-dots i { background: #ad91e2; width: .42rem; height: .42rem; border-radius: 50%; }
+        .terminal-dots i:nth-child(2) { opacity: .65; } .terminal-dots i:nth-child(3) { opacity: .4; }
+        .pipeline { list-style: none; padding: .4rem 1rem; }
+        .pipeline li { display: flex; align-items: flex-start; gap: .85rem; padding: .74rem 0; }
+        .pipeline li + li { border-top: 1px solid #29243b; }
+        .pipeline li > span { color: #c3acef; font-size: .8125rem; padding-top: .18rem; }
+        .pipeline strong, .pipeline small { display: block; }
+        .pipeline strong { font-size: .82rem; font-weight: 600; }
+        .pipeline small { margin-top: .2rem; color: #b7bfd8; font-size: .875rem; }
+        .feature-metrics { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem; }
+        .metric-label { font-size: .875rem; line-height: 1.5; }
+        .feature-metrics .metric-value { font-size: clamp(1.27rem, 2.8vw, 1.78rem); }
+        .projects-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1.15rem; }
+        .selected-grid { margin-top: 1.15rem; }
+        .selected-card { display: flex; flex-direction: column; }
+        .selected-card .tags { margin-top: auto; }
+        .selected-card h3 { line-height: 1.28; }
+        .selected-card .metrics { gap: 1rem; margin-bottom: .85rem; flex-wrap: wrap; }
+        .selected-card .metric { flex: 1 1 9rem; }
+        .selected-card .metric-value { font-size: 1.16rem; }
+        .fraud-card .project-kicker { color: #9de6d5; }
+        .rag-card .project-kicker { color: #a9c7ff; }
+        .tag { font-size: .73rem; background: #282034; border-color: #443451; padding: .18rem .52rem; }
+        .card-link { display: inline-block; font-size: .81rem; font-weight: 600; text-underline-offset: .22em; }
+        .archive-header { display: flex; align-items: baseline; flex-wrap: wrap; gap: .35rem 1rem; margin: 2.35rem 0 .92rem; }
+        .archive-header > span { color: var(--muted); font-size: .78rem; }
+        .archive-card { padding: 1.3rem; }
+        .archive-card .project-kicker { color: #a9a6ca; font-size: .66rem; }
+        .archive-card h3 { font-size: 1.08rem; }
+        .archive-card p { font-size: .85rem; margin-bottom: .8rem; }
+        .archive-card.rust-card .project-kicker { color: #edb286; }
+        .about-intro { max-width: 72ch; }
+        .exploring-section { padding: clamp(1rem, 3vw, 2rem); }
+        .exploring-section > h3 { display:flex; gap:.6rem; align-items:center; margin-bottom: 1rem; }
+        .exploring-grid { grid-template-columns: repeat(3,minmax(0,1fr)); gap: .8rem; }
+        .exploring-card { min-width: 0; padding: .9rem; }
+        .exploring-card h4 { font-size: .86rem; }
+        .experience-timeline { max-width: 850px; }
+        .exp-tags { gap: .4rem; }
+        .exp-tag { line-height: 1.4; font-size: .72rem; letter-spacing: 0; }
+        .skills-grid, .contact-grid { gap: .95rem; grid-template-columns: repeat(2,minmax(0,1fr)); }
+        .skill-card, .contact-card { min-width: 0; padding: 1.35rem; }
+        .contact-card a { display: block; overflow-wrap: anywhere; }
+        .blog-coming-soon { padding: 2.25rem 1.5rem; }
+        .mobile-menu-btn { font-size:.85rem; border:1px solid var(--border); border-radius:.4rem; padding:.35rem .7rem; font-family:inherit; }
+        @media (max-width: 900px) {
+          .exploring-grid { grid-template-columns: 1fr; }
+        }
+        @media (max-width: 768px) {
+          nav { padding: .9rem 1.1rem; }
+          .nav-links.is-open { position:absolute; display:grid; top:100%; left:0; right:0; padding:1rem 1.1rem; gap:.5rem; background:#10101b; border-bottom:1px solid var(--border); }
+          .nav-links a { padding:.35rem 0; }
+          .hero { padding: 7rem 1.15rem 2.8rem; }
+          section { padding: 3.1rem 1.15rem; }
+          .featured-project, .projects-grid { grid-template-columns: 1fr; }
+          .feature-metrics { gap: .6rem; }
+          .feature-metrics .metric-label { font-size: .875rem; }
+          .feature-copy h3 { font-size: 2.5rem; }
+          .hero-actions { flex-direction:row; align-items:initial; gap:.52rem; }
+          .hero-actions .btn { font-size:.77rem; padding:.59rem .64rem; }
+          .skills-grid, .contact-grid { grid-template-columns: 1fr; }
+        }
+        @media (max-width: 380px) { .hero h1 { font-size:2.13rem; } .feature-metrics { grid-template-columns: 1fr; } }
+        @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+
     </style>
 </head>
 <body>
     <header>
         <nav>
-            <div class="logo">ZaYeD</div>
-            <button class="mobile-menu-btn"><i class="fas fa-bars"></i></button>
-            <div class="nav-links">
-                <a href="#about">About</a>
+            <a class="logo" href="#top" aria-label="Zayed Ansari, home">ZaYeD<span>.</span></a>
+            <button class="mobile-menu-btn" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="site-navigation"><span>Menu</span></button>
+            <div class="nav-links" id="site-navigation">
                 <a href="#projects">Projects</a>
+                <a href="#about">About</a>
                 <a href="#experience">Experience</a>
                 <a href="#skills">Skills</a>
-                <a href="#blog">Blog</a>
+                <a href="#blog">Build Notes</a>
                 <a href="#contact">Contact</a>
             </div>
             <div class="social-icons">
-                <a href="https://github.com/zayed-ansari" target="_blank"><i class="fab fa-github"></i></a>
-                <a href="https://twitter.com/zayedansari2004" target="_blank"><i class="fab fa-twitter"></i></a>
-                <a href="https://linkedin.com/in/zayed-ansari-805a8525a" target="_blank"><i class="fab fa-linkedin"></i></a>
+                <a href="https://github.com/zayed-ansari" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://x.com/zayedansari2004" target="_blank" rel="noopener noreferrer" aria-label="X"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a>
+                <a href="https://linkedin.com/in/zayed-ansari-805a8525a" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
             </div>
         </nav>
     </header>
 
-    <section class="hero">
+    <main id="top">
+    <section class="hero" aria-label="Introduction">
         <div class="hero-content">
-           <h1>I build <span class="gradient-text">ML systems that survive</span> contact with real data.</h1>
-            <p>ML Engineer who goes deep, from <span class="gradient-text">streaming pipelines and model training to production deployment.</span></p>
-            <p>I care about what happens after the notebook closes, latency, failure modes, and whether it actually holds up under load.</p>
+            <div class="hero-badge"><span class="status-dot" aria-hidden="true"></span> AI Engineer / Mumbai</div>
+            <h1>I build AI agents that <span class="gradient-text">check their own work</span>.</h1>
+            <p>I'm Zayed. I build LLM agents and ML pipelines, and I care about what happens after the notebook closes: how the system evaluates a result, handles failure, and lets someone use what it built.</p>
             <div class="hero-actions">
                 <a href="#projects" class="btn btn-primary">
                     View Projects <i class="fas fa-arrow-right"></i>
                 </a>
-                <a href="zayed_ansari_resume.pdf" download class="btn btn-secondary">
+                <a href="./zayed_ansari_resume.pdf" download="Zayed_Ansari_Resume.pdf" class="btn btn-secondary">
                     <i class="fas fa-download"></i> Download Resume
                 </a>
                 <a href="#contact" class="btn btn-secondary">
@@ -739,76 +840,110 @@
         </div>
     </section>
 
+<section id="projects">
+    <div class="section-header">
+        <div class="section-label">Selected Work</div>
+        <h2 class="section-title">Projects</h2>
+    </div>
+    <article class="project-card featured-project" aria-labelledby="iteraml-title">
+        <div class="feature-copy">
+            <div class="project-kicker"><span>01 / FLAGSHIP PROJECT</span><span class="release-label">v1.1.0</span></div>
+            <h3 id="iteraml-title">IteraML</h3>
+            <p>Give it a CSV and a plain-English goal. IteraML plans the task, generates and trains candidate models, retries failed runs, and saves the best cross-validation result with an experiment report.</p>
+            <div class="tags"><span class="tag">LangGraph</span><span class="tag">Streamlit</span><span class="tag">Docker</span><span class="tag">scikit-learn</span></div>
+            <div class="card-actions">
+                <a class="btn btn-primary" href="https://github.com/zayed-ansari/IteraML" target="_blank" rel="noopener noreferrer">View code <span aria-hidden="true">↗</span></a>
+                <a class="btn btn-secondary" href="https://github.com/zayed-ansari/IteraML#demo" target="_blank" rel="noopener noreferrer">Watch demo <span aria-hidden="true">↗</span></a>
+            </div>
+        </div>
+        <div class="feature-visual">
+            <div class="terminal-bar"><span class="terminal-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>WORKFLOW</span></div>
+            <ol class="pipeline" aria-label="IteraML workflow">
+                <li><span>01</span><div><strong>Plan &amp; validate</strong><small>CSV + plain-English objective</small></div></li>
+                <li><span>02</span><div><strong>Generate &amp; train</strong><small>Python runs in restricted Docker containers</small></div></li>
+                <li><span>03</span><div><strong>Evaluate &amp; retry</strong><small>Keep the best result and write a report</small></div></li>
+            </ol>
+        </div>
+        <div class="metrics feature-metrics">
+            <div class="metric"><span class="metric-value">58</span><span class="metric-label">Automated tests passing in v1.1</span></div>
+            <div class="metric"><span class="metric-value">~34%</span><span class="metric-label">Shorter runtime in a local Penguins benchmark</span></div>
+        </div>
+    </article>
+
+    <div class="projects-grid selected-grid">
+        <article class="project-card selected-card fraud-card">
+            <div class="project-kicker">02 / STREAMING ML</div>
+            <h3>Real-Time Fraud Detection</h3>
+            <p>Built a Kafka and Spark pipeline that scores transactions with XGBoost, combines model scores with behavioral signals, and sends flagged cases for review.</p>
+            <div class="tags"><span class="tag">Kafka</span><span class="tag">PySpark</span><span class="tag">XGBoost</span><span class="tag">Redis</span></div>
+            <div class="metrics">
+                <div class="metric"><span class="metric-value">&lt;200 ms</span><span class="metric-label">Scoring latency</span></div>
+                <div class="metric"><span class="metric-value">6.3M</span><span class="metric-label">Simulated PaySim transactions</span></div>
+            </div>
+            <a class="inline-link card-link" href="https://github.com/zayed-ansari/fraud-detection-system" target="_blank" rel="noopener noreferrer">View code <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="project-card selected-card rag-card">
+            <div class="project-kicker">03 / RETRIEVAL</div>
+            <h3>Multi-Document RAG</h3>
+            <p>Built a PDF question-answering app that cites the source file and page, so readers can check the answer against the original document.</p>
+            <div class="tags"><span class="tag">LangChain</span><span class="tag">ChromaDB</span><span class="tag">Streamlit</span></div>
+            <div class="metrics">
+                <div class="metric"><span class="metric-value">Source + page</span><span class="metric-label">Citations for verification</span></div>
+            </div>
+            <div class="archive-links">
+                <a class="inline-link card-link" href="https://github.com/zayed-ansari/-RAG-project" target="_blank" rel="noopener noreferrer">View code <span aria-hidden="true">↗</span></a>
+                <a class="inline-link card-link" href="https://x.com/zayedansari2004/status/2018218683089531028" target="_blank" rel="noopener noreferrer">Read post <span aria-hidden="true">↗</span></a>
+            </div>
+        </article>
+    </div>
+
+    <div class="archive-header"><h3>Earlier projects</h3><span>Experiments across ML, NLP, and vision</span></div>
+    <div class="projects-grid archive-grid">
+        <article class="project-card archive-card rust-card">
+            <div class="project-kicker">RUST / ML FUNDAMENTALS</div>
+            <h3>Machine Learning in Rust</h3>
+            <p>Implemented ordinary least squares from scratch, built a BPE tokenizer, and trained Decision Tree and Random Forest models on Iris.</p>
+            <div class="archive-links"><a class="inline-link card-link" href="https://github.com/zayed-ansari/rust_ml_basics" target="_blank" rel="noopener noreferrer">View code <span aria-hidden="true">↗</span></a></div>
+        </article>
+        <article class="project-card archive-card">
+            <div class="project-kicker">NLP / FINE-TUNING</div>
+            <h3>Sonnet Generator</h3>
+            <p>Fine-tuned GPT-2 on Shakespeare's sonnets to explore how generation handles poetic structure, including meter and rhyme.</p>
+            <div class="archive-links"><a class="inline-link card-link" href="https://github.com/zayed-ansari/sonnet-generator" target="_blank" rel="noopener noreferrer">View code <span aria-hidden="true">↗</span></a><a class="inline-link card-link" href="https://x.com/zayedansari2004/status/1918361359026188783" target="_blank" rel="noopener noreferrer">Watch demo <span aria-hidden="true">↗</span></a></div>
+        </article>
+        <article class="project-card archive-card">
+            <div class="project-kicker">COMPUTER VISION / EDGE</div>
+            <h3>Real-Time Pothole Detection</h3>
+            <p>Collaborated on an Xception and InceptionV3 ensemble for road monitoring, focusing on model optimization and Raspberry Pi deployment.</p>
+            <span class="private-badge">Collaborative project · Code private</span>
+        </article>
+        <article class="project-card archive-card">
+            <div class="project-kicker">COMPUTER VISION / INFERENCE</div>
+            <h3>Classify-153</h3>
+            <p>Built a wildlife classifier for 153 species, with ONNX inference and Grad-CAM visualizations to inspect predictions.</p>
+            <div class="archive-links"><a class="inline-link card-link" href="https://github.com/zayed-ansari/Classify-153" target="_blank" rel="noopener noreferrer">View code <span aria-hidden="true">↗</span></a><a class="inline-link card-link" href="https://huggingface.co/spaces/zayed2004/Classify-153" target="_blank" rel="noopener noreferrer">Open demo <span aria-hidden="true">↗</span></a></div>
+        </article>
+    </div>
+</section>
+
     <!-- ABOUT SECTION -->
     <section id="about">
-        <div class="section-header">
-            <div class="section-label">Who I Am</div>
-            <h2 class="section-title">About Me</h2>
+    <div class="section-header">
+        <div class="section-label">About</div>
+        <h2 class="section-title">A bit about me</h2>
+    </div>
+    <div class="about-text about-intro">
+        <p>I'm an AI &amp; Data Science graduate based in Mumbai. I started with model training, then got interested in the parts around the model: data pipelines, evaluation, and how to keep a workflow going when something breaks.</p>
+    </div>
+    <div class="exploring-section">
+        <h3 class="section-label"><span class="status-dot" aria-hidden="true"></span> Currently Exploring</h3>
+        <div class="exploring-grid">
+            <div class="exploring-card"><div><h4>Agentic AI</h4><p>Building workflows with clear checks, retries, and places where a person stays in control.</p></div></div>
+            <div class="exploring-card"><div><h4>Evaluation &amp; deployment</h4><p>Testing what works across datasets and learning how to make ML tools easier for someone else to run.</p></div></div>
+            <div class="exploring-card"><div><h4>Research curiosity</h4><p>Reading ML papers and trying small implementations from scratch to understand the ideas behind them.</p></div></div>
         </div>
-        <div class="about-grid">
-            <div class="about-text">
-               <p>Hey, I'm Zayed, an AI Engineer from Mumbai who's genuinely obsessed with building things that work, not just things that demo well.</p>
-                <p>I got into AI because I wanted to understand how machines actually learn, not just call an API and call it a day. That curiosity pushed me into streaming 
-                pipelines, model deployment, and production ML systems, and I'm currently exploring lower-level programming (Rust, CUDA) to understand what's happening under the hood.</p>
-            </div>
-            <div class="about-stats">
-                <div class="stat-card">
-                    <div class="stat-value">4+</div>
-                    <div class="stat-label">Projects Shipped</div>
-                </div>
-                <div class="stat-card">
-                    <div class="stat-value">500K+</div>
-                    <div class="stat-label">Records Processed</div>
-                </div>
-                <div class="stat-card">
-                    <div class="stat-value">3+</div>
-                    <div class="stat-label">Models Deployed</div>
-                </div>
-                <div class="stat-card">
-                    <div class="stat-value">$35</div>
-                    <div class="stat-label">Cheapest Deploy</div>
-                </div>
-            </div>
-        </div>
-
-        <!-- Currently Exploring -->
-        <div class="exploring-section">
-            <div class="exploring-header">
-                <span class="status-dot"></span>
-                <span class="section-label" style="margin-bottom:0">Currently Exploring</span>
-            </div>
-            <div class="exploring-grid">
-                <div class="exploring-card">
-                    <i class="fas fa-cog"></i>
-                    <div>
-                        <h4>Rust for ML Systems</h4>
-                        <p>Building ML pipelines and tokenizers in Rust  where Python can't go. Learning the hard way: no GIL, no runtime overhead, no hiding from the compiler.</p>
-                    </div>
-                </div>
-                <div class="exploring-card">
-                    <i class="fas fa-microchip"></i>
-                    <div>
-                        <h4>CUDA & GPU Programming</h4>
-                        <p>Writing custom CUDA kernels for ML workloads. Understanding what actually happens on the GPU when a model trains  not just calling .cuda().</p>
-                    </div>
-                </div>
-                <div class="exploring-card">
-                    <i class="fas fa-layer-group"></i>
-                    <div>
-                        <h4>ML Infrastructure</h4>
-                        <p>MLflow experiment tracking, Docker-based deployments, and building systems that make models reproducible and production-ready  not just accurate.</p>
-                    </div>
-                </div>
-                <div class="exploring-card">
-                    <i class="fas fa-code-branch"></i>
-                    <div>
-                        <h4>Open Source Contribution</h4>
-                        <p>Actively looking to contribute to Rust ML crates like linfa and candle. Real codebases, real PRs  not README fixes.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+    </div>
+</section>
 
     <section id="experience">
         <div class="section-header">
@@ -818,185 +953,24 @@
         <div class="experience-timeline">
             <div class="exp-item">
                 <div class="exp-role">Python Developer Intern</div>
-                <div class="exp-company"><i class="fas fa-briefcase company-icon"></i> Helo.ai by Vivaconnect  Mumbai, Maharashtra</div>
+                <div class="exp-company"><i class="fas fa-briefcase company-icon"></i> Helo.ai by VivaConnect · Mumbai, Maharashtra</div>
                 <div class="exp-duration">Jan 2026 – Apr 2026</div>
                 <ul class="exp-desc">
-                <li>Built a self-service MIS reporting POC where non-technical users generate reports via natural language prompts,
-                integrating locally hosted Llama-3.2 (Ollama) with an agentic orchestration flow to output full reports from a single
-                query.</li>
-                <li>Automated schema change detection in the MIS reporting pipeline so that reports adapted to major or minor data
-                changes in a few hours instead of days, significantly reducing manual rework for analysts.</li>
-                <li>Developed a configuration-driven ETL pipeline in a Windmill OSS, three-node Python flow (extract, aggregate, save)
-operating across multiple MongoDB databases, fully API-triggered with zero hardcoded logic per data source.</li>
+                    <li>Built a reporting prototype that let non-technical users generate a full MIS report from a plain-English request, using Llama 3.2 locally through Ollama.</li>
+                    <li>Automated schema-change detection so the reporting pipeline could adapt to data changes in hours instead of days.</li>
+                    <li>Built a configurable Python ETL flow in Windmill that ran via API across multiple MongoDB databases without hardcoding each source.</li>
                 </ul>
                 <div class="exp-tags">
-                    <span class="exp-tag">PYTHON</span>
-                    <span class="exp-tag">PYSPARK</span>
-                    <span class="exp-tag">MACHINE LEARNING</span>
-                    <span class="exp-tag">DOCKER</span>
-                    <span class="exp-tag">POSTGRESQL</span>
-                    <span class="exp-tag">DATA PIPELINES</span>
+                    <span class="exp-tag">Python</span>
+                    <span class="exp-tag">Ollama</span>
+                    <span class="exp-tag">MongoDB</span>
+                    <span class="exp-tag">Windmill</span>
                 </div>
             </div>
         </div>
     </section>
 
-    <section id="projects">
-        <div class="section-header">
-            <div class="section-label">Featured Work</div>
-            <h2 class="section-title">Projects</h2>
-        </div>
-        <div class="projects-grid">
-
-            <!-- Rust ML -->
-            <div class="project-card rust-card">
-                <div class="project-header">
-                    <div class="project-icon"><i class="fas fa-cog"></i></div>
-                    <div class="project-links">
-                        <a href="https://github.com/zayed-ansari/rust_ml_basics" target="_blank" class="icon-link"><i class="fab fa-github"></i></a>
-                    </div>
-                </div>
-                <h3>ML in Rust  From Scratch</h3>
-                <p>Implementing ML algorithms in Rust using the linfa ecosystem. Built a BPE tokenizer from scratch, then trained Decision Tree and Random Forest classifiers on Iris. Manual train/test splits, fixed random seeds, all without Python's safety net.</p>
-                <div class="tags">
-                    <span class="tag tag-rust">Rust</span>
-                    <span class="tag tag-rust">linfa</span>
-                    <span class="tag tag-rust">rustlearn</span>
-                    <span class="tag">BPE Tokenizer</span>
-                    <span class="tag">Random Forest</span>
-                </div>
-                <div class="metrics">
-                    <div class="metric">
-                        <div class="metric-value">95.6%</div>
-                        <div class="metric-label">RF Accuracy <span class="metric-note">(Iris)</span></div>
-                    </div>
-                    <div class="metric">
-                        <div class="metric-value">Day 1</div>
-                        <div class="metric-label">First model trained <span class="metric-note">in Rust</span></div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- RAG -->
-            <div class="project-card">
-                <div class="project-header">
-                    <div class="project-icon"><i class="fas fa-database"></i></div>
-                    <div class="project-links">
-                        <a href="https://github.com/zayed-ansari/RAG-project" target="_blank" class="icon-link"><i class="fab fa-github"></i></a>
-                    </div>
-                </div>
-                <h3>Multi-Document RAG System</h3>
-                <p>Production-ready Retrieval-Augmented Generation system enabling multi-document querying across PDFs with automatic source citations. Processes 27-page documents with sub-second response times and 90%+ answer relevance.</p>
-                <div class="tags">
-                    <span class="tag">LangChain</span>
-                    <span class="tag">ChromaDB</span>
-                    <span class="tag">Gemini API</span>
-                    <span class="tag">Streamlit</span>
-                    <span class="tag">RAG</span>
-                </div>
-                <div class="metrics">
-                    <div class="metric">
-                        <div class="metric-value">90%+</div>
-                        <div class="metric-label">Answer Relevance <span class="metric-note">(via RAGAS eval)</span></div>
-                    </div>
-                    <div class="metric">
-                        <div class="metric-value">40%</div>
-                        <div class="metric-label">Coherence Improvement <span class="metric-note">(Ollama → Gemini)</span></div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Sonnet Generator -->
-            <div class="project-card">
-                <div class="project-header">
-                    <div class="project-icon"><i class="fas fa-feather"></i></div>
-                    <div class="project-links">
-                        <a href="https://github.com/zayed-ansari/sonnet-generator" target="_blank" class="icon-link"><i class="fab fa-github"></i></a>
-                        <a href="https://x.com/zayedansari2004/status/1918361359026188783" target="_blank" class="icon-link"><i class="fas fa-video"></i></a>
-                    </div>
-                </div>
-                <h3>Sonnet Generator</h3>
-                <p>Fine-tuned GPT-2 on Shakespeare's sonnets to generate real-time poetry with preserved meter and rhyme schemes. Engineered custom loss functions optimizing for poetic structure.</p>
-                <div class="tags">
-                    <span class="tag">GPT-2</span>
-                    <span class="tag">Fine-tuning</span>
-                    <span class="tag">PyTorch</span>
-                    <span class="tag">Flask</span>
-                    <span class="tag">Docker</span>
-                </div>
-                <div class="metrics">
-                    <div class="metric">
-                        <div class="metric-value">90%</div>
-                        <div class="metric-label">User Satisfaction <span class="metric-note">(beta tester survey)</span></div>
-                    </div>
-                    <div class="metric">
-                        <div class="metric-value">15%</div>
-                        <div class="metric-label">BLEU Improvement <span class="metric-note">(vs baseline GPT-2)</span></div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Pothole Detection -->
-            <div class="project-card">
-                <div class="project-header">
-                    <div class="project-icon"><i class="fas fa-road"></i></div>
-                    <div class="project-links">
-                        <span class="private-badge"><i class="fas fa-lock"></i> Collaborative · Code Private</span>
-                    </div>
-                </div>
-                <h3>Real-Time Pothole Detection</h3>
-                <p>Contributed to an ensemble CNN (Xception + InceptionV3) for road condition monitoring. Deployed on Raspberry Pi for edge inference, demonstrating low-cost AI solution for infrastructure monitoring. My contributions focused on model optimization and edge deployment.</p>
-                <div class="tags">
-                    <span class="tag">Computer Vision</span>
-                    <span class="tag">Transfer Learning</span>
-                    <span class="tag">Edge AI</span>
-                    <span class="tag">Raspberry Pi</span>
-                    <span class="tag">OpenCV</span>
-                </div>
-                <div class="metrics">
-                    <div class="metric">
-                        <div class="metric-value">93%</div>
-                        <div class="metric-label">Accuracy</div>
-                    </div>
-                    <div class="metric">
-                        <div class="metric-value">$35</div>
-                        <div class="metric-label">Hardware Cost</div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Classify-153 -->
-            <div class="project-card">
-                <div class="project-header">
-                    <div class="project-icon"><i class="fas fa-image"></i></div>
-                    <div class="project-links">
-                        <a href="https://github.com/zayed-ansari/Classify-153" target="_blank" class="icon-link"><i class="fab fa-github"></i></a>
-                        <a href="https://huggingface.co/spaces/zayed2004/Classify-153" target="_blank" class="icon-link"><i class="fas fa-external-link-alt"></i></a>
-                    </div>
-                </div>
-                <h3>Classify-153</h3>
-                <p>Wildlife species classifier processing 10K+ images across 153 classes. Optimized with ONNX runtime for real-time inference. Includes Grad-CAM visualizations for model interpretability.</p>
-                <div class="tags">
-                    <span class="tag">InceptionV3</span>
-                    <span class="tag">Xception</span>
-                    <span class="tag">ONNX</span>
-                    <span class="tag">Grad-CAM</span>
-                    <span class="tag">Hugging Face</span>
-                </div>
-                <div class="metrics">
-                    <div class="metric">
-                        <div class="metric-value">96%</div>
-                        <div class="metric-label">Accuracy</div>
-                    </div>
-                    <div class="metric">
-                        <div class="metric-value">25%</div>
-                        <div class="metric-label">Latency Reduction</div>
-                    </div>
-                </div>
-            </div>
-
-        </div>
-    </section>
+    
 
     <section id="skills">
         <div class="section-header">
@@ -1019,7 +993,7 @@ operating across multiple MongoDB databases, fully API-triggered with zero hardc
                 <ul class="skill-list">
                     <li>LangChain & LangGraph</li>
                     <li>RAG Systems</li>
-                    <li>Vector Databases (ChromaDB, Pinecone)</li>
+                    <li>Vector Search (ChromaDB)</li>
                     <li>Prompt Engineering</li>
                     <li>Model Optimization (LoRA, QLoRA)</li>
                 </ul>
@@ -1029,7 +1003,7 @@ operating across multiple MongoDB databases, fully API-triggered with zero hardc
                 <ul class="skill-list">
                     <li>Docker & Containerization</li>
                     <li>MLflow Experiment Tracking</li>
-                    <li>Git & CI/CD</li>
+                    <li>Kafka &amp; Spark</li>
                     <li>Flask & FastAPI</li>
                     <li>Hugging Face Spaces</li>
                 </ul>
@@ -1037,9 +1011,8 @@ operating across multiple MongoDB databases, fully API-triggered with zero hardc
             <div class="skill-card">
                 <h3><i class="fas fa-code"></i> Programming</h3>
                 <ul class="skill-list">
-                    <li>Python (Advanced)</li>
-                    <li>Rust <span class="skill-badge">LEARNING</span></li>
-                    <li>C++ / CUDA (Intermediate)</li>
+                    <li>Python</li>
+                    <li>Git &amp; pytest</li>
                     <li>SQL & Data Processing</li>
                     <li>NumPy, Pandas, scikit-learn</li>
                 </ul>
@@ -1048,24 +1021,16 @@ operating across multiple MongoDB databases, fully API-triggered with zero hardc
     </section>
 
     <section id="blog">
-        <div class="section-header">
-            <div class="section-label">Writing</div>
-            <h2 class="section-title">Blog</h2>
-        </div>
-        <div class="blog-coming-soon">
-            <div class="blog-icon"><i class="fas fa-pen-nib"></i></div>
-            <h3>Posts Coming Soon</h3>
-            <p>Writing about what I actually build and break  Rust for ML, CUDA internals, production data pipelines, and the gap between tutorials and real systems.</p>
-            <div class="blog-topics">
-                <span class="blog-topic-tag">Rust × ML</span>
-                <span class="blog-topic-tag">CUDA Internals</span>
-                <span class="blog-topic-tag">ML Pipelines</span>
-                <span class="blog-topic-tag">Systems Engineering</span>
-                <span class="blog-topic-tag">Learning in Public</span>
-            </div>
-            <p class="blog-cta-text">Follow along on <a href="https://x.com/zayedansari2004" target="_blank" class="inline-link">@zayedansari2004</a> in the meantime.</p>
-        </div>
-    </section>
+    <div class="section-header">
+        <div class="section-label">Writing</div>
+        <h2 class="section-title">Build notes</h2>
+    </div>
+    <div class="blog-coming-soon">
+        <h3>What worked, what broke</h3>
+        <p>I post short notes on building agents, debugging ML workflows, and testing ideas from papers.</p>
+        <a class="btn btn-secondary" href="https://x.com/zayedansari2004" target="_blank" rel="noopener noreferrer">Read my notes on X <span aria-hidden="true">↗</span></a>
+    </div>
+</section>
 
     <section id="contact">
         <div class="section-header">
@@ -1081,21 +1046,21 @@ operating across multiple MongoDB databases, fully API-triggered with zero hardc
                 </a>
             </div>
             <div class="contact-card">
-                <a href="https://github.com/zayed-ansari" target="_blank">
+                <a href="https://github.com/zayed-ansari" target="_blank" rel="noopener noreferrer">
                     <i class="fab fa-github"></i>
                     <h3>GitHub</h3>
                     @zayed-ansari
                 </a>
             </div>
             <div class="contact-card">
-                <a href="https://x.com/zayedansari2004" target="_blank">
-                    <i class="fab fa-twitter"></i>
-                    <h3>Twitter/X</h3>
+                <a href="https://x.com/zayedansari2004" target="_blank" rel="noopener noreferrer">
+                    <i class="fa-brands fa-x-twitter" aria-hidden="true"></i>
+                    <h3>X / Twitter</h3>
                     @zayedansari2004
                 </a>
             </div>
             <div class="contact-card">
-                <a href="https://linkedin.com/in/zayed-ansari-805a8525a" target="_blank">
+                <a href="https://linkedin.com/in/zayed-ansari-805a8525a" target="_blank" rel="noopener noreferrer">
                     <i class="fab fa-linkedin"></i>
                     <h3>LinkedIn</h3>
                     Zayed Ansari
@@ -1104,9 +1069,24 @@ operating across multiple MongoDB databases, fully API-triggered with zero hardc
         </div>
     </section>
 
+    </main>
     <footer>
         <p>Built by Zayed Ansari · Mumbai · 2026</p>
     </footer>
 
+<script>
+    const menu = document.querySelector('.mobile-menu-btn');
+    const navigation = document.querySelector('#site-navigation');
+    function toggleMenu(open) {
+        menu.setAttribute('aria-expanded', String(open));
+        menu.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
+        navigation.classList.toggle('is-open', open);
+    }
+    menu.addEventListener('click', () => toggleMenu(menu.getAttribute('aria-expanded') !== 'true'));
+    navigation.addEventListener('click', event => { if (event.target.closest('a')) toggleMenu(false); });
+    document.addEventListener('keydown', event => {
+        if (event.key === 'Escape' && menu.getAttribute('aria-expanded') === 'true') { toggleMenu(false); menu.focus(); }
+    });
+</script>
 </body>
 </html>
