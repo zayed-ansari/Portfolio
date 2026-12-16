@@ -5,8 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Zayed Ansari | AI Engineer</title>
     <meta name="description" content="Zayed Ansari, AI engineer in Mumbai. Projects in agentic machine learning, streaming fraud detection, and document question answering.">
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <style>
         * {
             margin: 0;
@@ -723,25 +722,42 @@
         .project-card:hover { transform: none; border-color: #77649e; }
         .project-card p { font-size: .95rem; }
         .featured-project { display: grid; grid-template-columns: minmax(0,1.12fr) minmax(0,.88fr); align-items: center; gap: 1.8rem 2rem; border-color: #6a508d; background: radial-gradient(ellipse at 94% 2%, #322049 0, transparent 56%),linear-gradient(145deg,#1b152a,#11101e); }
-        .feature-copy h3 { font-size: clamp(2.25rem, 5.5vw, 4rem); line-height: 1.04; letter-spacing: -.07em; margin: .75rem 0 1rem; }
-        .feature-copy p { max-width: 62ch; }
+        .feature-copy h3 { font-size: clamp(2.25rem, 5.5vw, 4rem); line-height: 1.04; letter-spacing: -.07em; margin: .75rem 0 .35rem; }
+        .project-subtitle { color: #d4bcff; font-size: .95rem; font-weight: 500; margin-bottom: 1rem; letter-spacing: -.01em; }
+        .feature-copy > p:not(.project-subtitle):not(.demo-note) { max-width: 62ch; }
         .project-kicker { color: #d4bcff; font-size: .72rem; letter-spacing: .09em; font-weight: 700; display: flex; align-items: center; flex-wrap: wrap; gap: .55rem; margin-bottom: .8rem; }
         .release-label { background: #2e2242; border: 1px solid #5d477d; color: #e4d2ff; padding: .16rem .45rem; border-radius: 5px; letter-spacing: .025em; }
         .card-actions, .archive-links { display: flex; gap: .75rem 1.1rem; flex-wrap: wrap; }
-        .card-actions .btn { padding: .65rem .88rem; font-size: .8rem; }
+        .card-actions .btn { padding: .65rem .88rem; font-size: .8rem; cursor: pointer; }
+        .demo-note { margin-top: .7rem; margin-bottom: 0 !important; font-size: .75rem !important; color: var(--muted); line-height: 1.5; max-width: 58ch; }
         .feature-visual { border: 1px solid #544269; border-radius: 13px; background: #0a0913; overflow: hidden; min-width: 0; }
         .terminal-bar { background: #191326; border-bottom: 1px solid #332641; padding: .72rem .9rem; font-size: .8125rem; color: #d4c0f2; display: flex; gap: .9rem; align-items: center; letter-spacing: .13em; }
         .terminal-dots { display: flex; gap: .3rem; }
         .terminal-dots i { background: #ad91e2; width: .42rem; height: .42rem; border-radius: 50%; }
         .terminal-dots i:nth-child(2) { opacity: .65; } .terminal-dots i:nth-child(3) { opacity: .4; }
-        .pipeline { list-style: none; padding: .4rem 1rem; }
-        .pipeline li { display: flex; align-items: flex-start; gap: .85rem; padding: .74rem 0; }
+        .pipeline { list-style: none; padding: .35rem 1rem; }
+        .pipeline li { display: flex; align-items: flex-start; gap: .85rem; padding: .56rem 0; }
         .pipeline li + li { border-top: 1px solid #29243b; }
-        .pipeline li > span { color: #c3acef; font-size: .8125rem; padding-top: .18rem; }
+        .pipeline li > span { color: #c3acef; font-size: .8125rem; padding-top: .14rem; }
         .pipeline strong, .pipeline small { display: block; }
         .pipeline strong { font-size: .82rem; font-weight: 600; }
-        .pipeline small { margin-top: .2rem; color: #b7bfd8; font-size: .875rem; }
+        .pipeline small { margin-top: .16rem; color: #b7bfd8; font-size: .8125rem; line-height: 1.45; }
         .feature-metrics { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem; }
+        .feature-capabilities { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: .85rem; padding-top: 1.15rem; border-top: 1px solid var(--border); }
+        .capability-item { background: rgba(255,255,255,0.025); border: 1px solid #2e2944; border-radius: .65rem; padding: .75rem .9rem; display: flex; align-items: center; gap: .6rem; font-size: .8rem; color: var(--text); line-height: 1.35; }
+        .capability-item i { color: var(--accent); font-size: .85rem; flex-shrink: 0; }
+        .case-study { margin-top: 1.15rem; border-radius: 17px; border: 1px solid #544269; background: linear-gradient(160deg,#151324,#0f0f1a); padding: clamp(1.35rem,3vw,2.2rem); }
+        .case-study[hidden] { display: none; }
+        .case-study-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; padding-bottom: 1.25rem; border-bottom: 1px solid var(--border); margin-bottom: 1.5rem; }
+        .case-study-header h3 { font-size: clamp(1.35rem,3vw,1.75rem); letter-spacing: -.03em; margin-top: .35rem; }
+        .case-study-close { padding: .48rem .8rem; font-size: .78rem; cursor: pointer; flex-shrink: 0; }
+        .case-study-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1.15rem; }
+        .case-study-block { background: rgba(255,255,255,0.02); border: 1px solid #2b2940; border-radius: 12px; padding: 1.2rem 1.3rem; }
+        .case-study-block h4 { font-size: .92rem; color: #d4bcff; margin-bottom: .65rem; letter-spacing: .01em; }
+        .case-study-block p { color: var(--muted); font-size: .875rem; line-height: 1.7; }
+        .case-study-list { list-style: none; display: flex; flex-direction: column; gap: .55rem; }
+        .case-study-list li { color: var(--muted); font-size: .85rem; line-height: 1.6; display: flex; align-items: flex-start; gap: .6rem; }
+        .case-study-list li::before { content: "→"; color: var(--accent); flex-shrink: 0; }
         .metric-label { font-size: .875rem; line-height: 1.5; }
         .feature-metrics .metric-value { font-size: clamp(1.27rem, 2.8vw, 1.78rem); }
         .projects-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1.15rem; }
@@ -779,6 +795,7 @@
         .mobile-menu-btn { font-size:.85rem; border:1px solid var(--border); border-radius:.4rem; padding:.35rem .7rem; font-family:inherit; }
         @media (max-width: 900px) {
           .exploring-grid { grid-template-columns: 1fr; }
+          .feature-capabilities { grid-template-columns: repeat(2,minmax(0,1fr)); }
         }
         @media (max-width: 768px) {
           nav { padding: .9rem 1.1rem; }
@@ -786,7 +803,8 @@
           .nav-links a { padding:.35rem 0; }
           .hero { padding: 7rem 1.15rem 2.8rem; }
           section { padding: 3.1rem 1.15rem; }
-          .featured-project, .projects-grid { grid-template-columns: 1fr; }
+          .featured-project, .projects-grid, .case-study-grid { grid-template-columns: 1fr; }
+          .case-study-header { flex-direction: column; align-items: stretch; }
           .feature-metrics { gap: .6rem; }
           .feature-metrics .metric-label { font-size: .875rem; }
           .feature-copy h3 { font-size: 2.5rem; }
@@ -794,9 +812,36 @@
           .hero-actions .btn { font-size:.77rem; padding:.59rem .64rem; }
           .skills-grid, .contact-grid { grid-template-columns: 1fr; }
         }
+        @media (max-width: 520px) { .feature-capabilities { grid-template-columns: 1fr; } }
         @media (max-width: 380px) { .hero h1 { font-size:2.13rem; } .feature-metrics { grid-template-columns: 1fr; } }
         @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
 
+
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        h1, h2, h3, h4,
+        .section-title,
+        .exp-role,
+        .exploring-card h4,
+        .blog-coming-soon h3 {
+            font-family: 'Space Grotesk', sans-serif;
+        }
+
+        .nav-links a,
+        .btn,
+        footer {
+            font-family: 'Inter', sans-serif;
+        }
+
+        h1 {
+            letter-spacing: -0.045em;
+        }
+
+        h2, h3 {
+            letter-spacing: -0.025em;
+        }
     </style>
 </head>
 <body>
@@ -847,26 +892,82 @@
     </div>
     <article class="project-card featured-project" aria-labelledby="iteraml-title">
         <div class="feature-copy">
-            <div class="project-kicker"><span>01 / FLAGSHIP PROJECT</span><span class="release-label">v1.1.0</span></div>
+            <div class="project-kicker"><span>01 / FLAGSHIP PROJECT</span><span class="release-label">v2.0.0</span></div>
             <h3 id="iteraml-title">IteraML</h3>
-            <p>Give it a CSV and a plain-English goal. IteraML plans the task, generates and trains candidate models, retries failed runs, and saves the best cross-validation result with an experiment report.</p>
-            <div class="tags"><span class="tag">LangGraph</span><span class="tag">Streamlit</span><span class="tag">Docker</span><span class="tag">scikit-learn</span></div>
+            <p class="project-subtitle">Agentic Machine Learning Workspace</p>
+            <p>An agentic machine learning workspace that converts CSV datasets and natural-language objectives into trained and evaluated ML solutions. It plans experiments, generates training code, executes it in restricted Docker containers, recovers from execution failures, and iteratively improves model performance.</p>
+            <div class="tags"><span class="tag">Python</span><span class="tag">LangGraph</span><span class="tag">FastAPI</span><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">SQLite</span><span class="tag">Docker</span><span class="tag">scikit-learn</span><span class="tag">Azure</span></div>
             <div class="card-actions">
-                <a class="btn btn-primary" href="https://github.com/zayed-ansari/IteraML" target="_blank" rel="noopener noreferrer">View code <span aria-hidden="true">↗</span></a>
-                <a class="btn btn-secondary" href="https://github.com/zayed-ansari/IteraML#demo" target="_blank" rel="noopener noreferrer">Watch demo <span aria-hidden="true">↗</span></a>
+                <a class="btn btn-primary" href="https://github.com/zayed-ansari/IteraML" target="_blank" rel="noopener noreferrer">View Code <span aria-hidden="true">↗</span></a>
+                <a class="btn btn-secondary" href="https://iteraml-demo.centralindia.cloudapp.azure.com/" target="_blank" rel="noopener noreferrer">Public Demo <span aria-hidden="true">↗</span></a>
+                <button type="button" class="btn btn-secondary" id="case-study-toggle" aria-expanded="false" aria-controls="iteraml-case-study">Case Study <span aria-hidden="true">↓</span></button>
             </div>
+            <p class="demo-note">Public demo uses simulated experiments without live model training or external LLM connections.</p>
         </div>
         <div class="feature-visual">
             <div class="terminal-bar"><span class="terminal-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>WORKFLOW</span></div>
             <ol class="pipeline" aria-label="IteraML workflow">
-                <li><span>01</span><div><strong>Plan &amp; validate</strong><small>CSV + plain-English objective</small></div></li>
-                <li><span>02</span><div><strong>Generate &amp; train</strong><small>Python runs in restricted Docker containers</small></div></li>
-                <li><span>03</span><div><strong>Evaluate &amp; retry</strong><small>Keep the best result and write a report</small></div></li>
+                <li><span>01</span><div><strong>Analyze &amp; Plan</strong><small>Inspect the dataset and validate the modeling strategy.</small></div></li>
+                <li><span>02</span><div><strong>Human Approval</strong><small>Request user approval when outlier handling requires a decision.</small></div></li>
+                <li><span>03</span><div><strong>Generate &amp; Execute</strong><small>Generate and execute training code inside restricted Docker containers.</small></div></li>
+                <li><span>04</span><div><strong>Evaluate &amp; Improve</strong><small>Evaluate candidate models, diagnose failures, and iteratively improve results.</small></div></li>
+                <li><span>05</span><div><strong>Finalize</strong><small>Save the best result and provide downloadable experiment artifacts.</small></div></li>
             </ol>
         </div>
-        <div class="metrics feature-metrics">
-            <div class="metric"><span class="metric-value">58</span><span class="metric-label">Automated tests passing in v1.1</span></div>
-            <div class="metric"><span class="metric-value">~34%</span><span class="metric-label">Shorter runtime in a local Penguins benchmark</span></div>
+        <div class="feature-capabilities" aria-label="Key engineering capabilities">
+            <div class="capability-item"><i class="fas fa-user-check" aria-hidden="true"></i><span>Human-in-the-loop approval</span></div>
+            <div class="capability-item"><i class="fas fa-rotate-right" aria-hidden="true"></i><span>Automated failure recovery</span></div>
+            <div class="capability-item"><i class="fas fa-database" aria-hidden="true"></i><span>Persistent experiment history</span></div>
+            <div class="capability-item"><i class="fas fa-cloud" aria-hidden="true"></i><span>Azure deployment</span></div>
+        </div>
+    </article>
+
+    <article class="case-study" id="iteraml-case-study" aria-labelledby="case-study-heading" hidden>
+        <div class="case-study-header">
+            <div>
+                <div class="project-kicker"><span>ENGINEERING CASE STUDY</span><span class="release-label">IteraML v2.0.0</span></div>
+                <h3 id="case-study-heading">Designing an Agentic ML Workspace</h3>
+            </div>
+            <button type="button" class="btn btn-secondary case-study-close" id="case-study-close">Close <span aria-hidden="true">×</span></button>
+        </div>
+        <div class="case-study-grid">
+            <div class="case-study-block">
+                <h4>The Problem</h4>
+                <p>Building machine learning models involves repeated decisions around data preprocessing, model selection, evaluation, debugging, and experimentation. IteraML explores how an agentic workflow can automate these steps while retaining human control over important decisions.</p>
+            </div>
+            <div class="case-study-block">
+                <h4>The Approach</h4>
+                <p>LangGraph coordinates the workflow as a stateful graph across dataset analysis, experiment planning, plan validation, Python code generation, sandboxed execution, model evaluation, automated failure diagnosis, and iterative improvement.</p>
+            </div>
+            <div class="case-study-block">
+                <h4>Evolution from v1.1 to v2.0</h4>
+                <p>v2.0 transitions IteraML from a single-process Streamlit prototype to a full-stack application with a React and TypeScript frontend, a FastAPI backend, persistent SQLite experiment history, live execution logs, and Azure deployment.</p>
+            </div>
+            <div class="case-study-block">
+                <h4>Deployment</h4>
+                <p>IteraML is deployed on an Azure virtual machine with HTTPS. To keep public access predictable without running live model training or external LLM calls, the public demo intentionally uses simulated experiments.</p>
+            </div>
+            <div class="case-study-block">
+                <h4>Engineering Decisions</h4>
+                <ul class="case-study-list">
+                    <li>LangGraph for stateful agent orchestration.</li>
+                    <li>FastAPI for separating the frontend from the execution engine.</li>
+                    <li>Docker for restricted execution of generated Python code.</li>
+                    <li>Human-in-the-loop approval for outlier handling.</li>
+                    <li>SQLite for persistent experiment history.</li>
+                    <li>Automated diagnosis and retries for execution failures.</li>
+                    <li>Resource limits, execution timeouts, and automatic workspace cleanup.</li>
+                </ul>
+            </div>
+            <div class="case-study-block">
+                <h4>Current Limitations</h4>
+                <ul class="case-study-list">
+                    <li>Single active experiment at a time.</li>
+                    <li>No multi-tenant isolation.</li>
+                    <li>Docker restrictions are not a complete security boundary.</li>
+                    <li>Provider-specific structured output failures may still occur.</li>
+                </ul>
+            </div>
         </div>
     </article>
 
@@ -995,16 +1096,14 @@
                     <li>RAG Systems</li>
                     <li>Vector Search (ChromaDB)</li>
                     <li>Prompt Engineering</li>
-                    <li>Model Optimization (LoRA, QLoRA)</li>
+                    <li>Model Optimization (LoRA)</li>
                 </ul>
             </div>
             <div class="skill-card">
-                <h3><i class="fas fa-tools"></i> MLOps & Deployment</h3>
+                <h3><i class="fas fa-tools"></i>Deployment</h3>
                 <ul class="skill-list">
                     <li>Docker & Containerization</li>
-                    <li>MLflow Experiment Tracking</li>
-                    <li>Kafka &amp; Spark</li>
-                    <li>Flask & FastAPI</li>
+                    <li>FastAPI</li>
                     <li>Hugging Face Spaces</li>
                 </ul>
             </div>
@@ -1012,9 +1111,9 @@
                 <h3><i class="fas fa-code"></i> Programming</h3>
                 <ul class="skill-list">
                     <li>Python</li>
-                    <li>Git &amp; pytest</li>
-                    <li>SQL & Data Processing</li>
-                    <li>NumPy, Pandas, scikit-learn</li>
+                    <li>Git</li>
+                    <li>Postgresql </li>
+                    <li>Rust (exploring) </li>
                 </ul>
             </div>
         </div>
@@ -1087,6 +1186,33 @@
     document.addEventListener('keydown', event => {
         if (event.key === 'Escape' && menu.getAttribute('aria-expanded') === 'true') { toggleMenu(false); menu.focus(); }
     });
+
+    const caseStudyToggle = document.querySelector('#case-study-toggle');
+    const caseStudyClose = document.querySelector('#case-study-close');
+    const caseStudy = document.querySelector('#iteraml-case-study');
+    function setCaseStudyOpen(open, shouldScroll = false) {
+        if (!caseStudy || !caseStudyToggle) return;
+        caseStudy.hidden = !open;
+        caseStudyToggle.setAttribute('aria-expanded', String(open));
+        const arrow = caseStudyToggle.querySelector('span[aria-hidden="true"]');
+        if (arrow) arrow.textContent = open ? '↑' : '↓';
+        if (open && shouldScroll) {
+            const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            caseStudy.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'start' });
+        }
+    }
+    if (caseStudyToggle && caseStudy) {
+        caseStudyToggle.addEventListener('click', () => {
+            const isOpen = caseStudyToggle.getAttribute('aria-expanded') === 'true';
+            setCaseStudyOpen(!isOpen, !isOpen);
+        });
+    }
+    if (caseStudyClose && caseStudyToggle) {
+        caseStudyClose.addEventListener('click', () => {
+            setCaseStudyOpen(false, false);
+            caseStudyToggle.focus();
+        });
+    }
 </script>
 </body>
 </html>
