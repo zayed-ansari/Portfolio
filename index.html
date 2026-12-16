@@ -655,6 +655,8 @@
             line-height: 1.7;
         }
 
+        .notes-links { list-style: none; display: flex; flex-direction: column; gap: .6rem; margin: 0 auto 1.75rem; padding: 0; }
+        .notes-links a { font-size: .95rem; }
         .blog-topics {
             display: flex;
             flex-wrap: wrap;
@@ -742,7 +744,7 @@
         .pipeline strong, .pipeline small { display: block; }
         .pipeline strong { font-size: .82rem; font-weight: 600; }
         .pipeline small { margin-top: .16rem; color: #b7bfd8; font-size: .8125rem; line-height: 1.45; }
-        .feature-metrics { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem; }
+        .feature-metrics { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(auto-fit,minmax(11rem,1fr)); gap: 1rem; }
         .feature-capabilities { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: .85rem; padding-top: 1.15rem; border-top: 1px solid var(--border); }
         .capability-item { background: rgba(255,255,255,0.025); border: 1px solid #2e2944; border-radius: .65rem; padding: .75rem .9rem; display: flex; align-items: center; gap: .6rem; font-size: .8rem; color: var(--text); line-height: 1.35; }
         .capability-item i { color: var(--accent); font-size: .85rem; flex-shrink: 0; }
@@ -869,8 +871,8 @@
     <section class="hero" aria-label="Introduction">
         <div class="hero-content">
             <div class="hero-badge"><span class="status-dot" aria-hidden="true"></span> AI Engineer / Mumbai</div>
-            <h1>I love to build <span class="gradient-text">AI agents and experiment </span> with them</h1>
-            <p>I'm Zayed. I build LLM agents and ML pipelines, and I care about what happens after the notebook closes: how the system evaluates a result, handles failure, and lets someone use what it built.</p>
+            <h1>Building <span class="gradient-text">AI beyond the notebook</span></h1>
+            <p>I'm Zayed. I build LLM agents and ML pipelines, and I care about how a system checks its own results, recovers from failure, and lets someone else actually use what it built.</p>
             <div class="hero-actions">
                 <a href="#projects" class="btn btn-primary">
                     View Projects <i class="fas fa-arrow-right"></i>
@@ -914,11 +916,24 @@
                 <li><span>05</span><div><strong>Finalize</strong><small>Save the best result and provide downloadable experiment artifacts.</small></div></li>
             </ol>
         </div>
-        <div class="feature-capabilities" aria-label="Key engineering capabilities">
-            <div class="capability-item"><i class="fas fa-user-check" aria-hidden="true"></i><span>Human-in-the-loop approval</span></div>
-            <div class="capability-item"><i class="fas fa-rotate-right" aria-hidden="true"></i><span>Automated failure recovery</span></div>
-            <div class="capability-item"><i class="fas fa-database" aria-hidden="true"></i><span>Persistent experiment history</span></div>
-            <div class="capability-item"><i class="fas fa-cloud" aria-hidden="true"></i><span>Azure deployment</span></div>
+        <div class="metrics feature-metrics" aria-label="IteraML highlights">
+            <div class="metric">
+                <span class="metric-value">99%</span>
+                <span class="metric-label">CV accuracy</span>
+                <span class="metric-note">Penguins dataset</span>
+            </div>
+
+            <div class="metric">
+                <span class="metric-value">103</span>
+                <span class="metric-label">Passing tests</span>
+                <span class="metric-note">v2.0.0 release</span>
+            </div>
+
+            <div class="metric">
+                <span class="metric-value">34%</span>
+                <span class="metric-label">Runtime reduction</span>
+                <span class="metric-note">Earlier local benchmark</span>
+            </div>
         </div>
     </article>
 
@@ -942,6 +957,7 @@
             <div class="case-study-block">
                 <h4>Evolution from v1.1 to v2.0</h4>
                 <p>v2.0 transitions IteraML from a single-process Streamlit prototype to a full-stack application with a React and TypeScript frontend, a FastAPI backend, persistent SQLite experiment history, live execution logs, and Azure deployment.</p>
+                <p><a class="inline-link" href="https://github.com/zayed-ansari/IteraML/releases" target="_blank" rel="noopener noreferrer">See all releases <span aria-hidden="true">↗</span></a></p>
             </div>
             <div class="case-study-block">
                 <h4>Deployment</h4>
@@ -1078,45 +1094,46 @@
             <div class="section-label">Tech Stack</div>
             <h2 class="section-title">Skills & Technologies</h2>
         </div>
+        
         <div class="skills-grid">
             <div class="skill-card">
                 <h3><i class="fas fa-brain"></i> Machine Learning</h3>
                 <ul class="skill-list">
-                    <li>PyTorch & TensorFlow</li>
-                    <li>Hugging Face Transformers</li>
-                    <li>Fine-tuning & Transfer Learning</li>
-                    <li>Computer Vision (CNNs, Object Detection)</li>
-                    <li>NLP & Text Generation</li>
+                    <li>PyTorch &amp; TensorFlow</li>
+                    <li>Scikit-learn &amp; XGBoost</li>
+                    <li>NumPy &amp; Pandas</li>
                 </ul>
             </div>
+
             <div class="skill-card">
-                <h3><i class="fas fa-robot"></i> LLM & AI</h3>
+                <h3><i class="fas fa-robot"></i> LLM &amp; Agents</h3>
                 <ul class="skill-list">
-                    <li>LangChain & LangGraph</li>
+                    <li>LangGraph &amp; LangChain</li>
                     <li>RAG Systems</li>
-                    <li>Vector Search (ChromaDB)</li>
-                    <li>Prompt Engineering</li>
-                    <li>Model Optimization (LoRA)</li>
+                    <li>ChromaDB</li>
                 </ul>
             </div>
+
             <div class="skill-card">
-                <h3><i class="fas fa-tools"></i>Deployment</h3>
+                <h3><i class="fas fa-server"></i> Backend &amp; Data</h3>
                 <ul class="skill-list">
-                    <li>Docker & Containerization</li>
-                    <li>FastAPI</li>
-                    <li>Hugging Face Spaces</li>
+                    <li>FastAPI &amp; Pydantic</li>
+                    <li>PostgreSQL</li>
+                    <li>Redis</li>
                 </ul>
             </div>
+
             <div class="skill-card">
-                <h3><i class="fas fa-code"></i> Programming</h3>
+                <h3><i class="fas fa-code"></i> Programming &amp; Tools</h3>
                 <ul class="skill-list">
-                    <li>Python</li>
-                    <li>Git</li>
-                    <li>Postgresql </li>
-                    <li>Rust (exploring) </li>
+                    <li>Python &amp; SQL</li>
+                    <li>Docker</li>
+                    <li>Azure</li>
+                    <li>Git &amp; Pytest</li>
                 </ul>
             </div>
         </div>
+
     </section>
 
     <section id="blog">
@@ -1127,7 +1144,19 @@
     <div class="blog-coming-soon">
         <h3>What worked, what broke</h3>
         <p>I post short notes on building agents, debugging ML workflows, and testing ideas from papers.</p>
-        <a class="btn btn-secondary" href="https://x.com/zayedansari2004" target="_blank" rel="noopener noreferrer">Read my notes on X <span aria-hidden="true">↗</span></a>
+        <ul class="notes-links">
+                <li>
+            <a class="inline-link"
+            href="https://x.com/search?q=from:zayedansari2004+IteraML&f=live"
+            target="_blank"
+            rel="noopener noreferrer">
+                Building IteraML v2.0 — From prototype to cloud deployment ↗
+            </a>
+        </li>
+            <li><a class="inline-link" href="https://x.com/zayedansari2004/status/2018218683089531028" target="_blank" rel="noopener noreferrer">Multi-document RAG with source citations <span aria-hidden="true">↗</span></a></li>
+            <li><a class="inline-link" href="https://x.com/zayedansari2004/status/1918361359026188783" target="_blank" rel="noopener noreferrer">Fine-tuning GPT-2 on Shakespeare's sonnets <span aria-hidden="true">↗</span></a></li>
+        </ul>
+        <a class="btn btn-secondary" href="https://x.com/zayedansari2004" target="_blank" rel="noopener noreferrer">More notes on X <span aria-hidden="true">↗</span></a>
     </div>
 </section>
 
