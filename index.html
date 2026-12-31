@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Zayed Ansari | AI Engineer</title>
-    <meta name="description" content="Zayed Ansari, AI engineer in Mumbai. Projects in agentic machine learning, streaming fraud detection, and document question answering.">
+    <meta name="description" content="Zayed Ansari, AI engineer in Mumbai. Projects in agentic machine learning, real-time banking fraud detection, and document question answering.">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <style>
         * {
@@ -772,6 +772,19 @@
         .selected-card .metric-value { font-size: 1.16rem; }
         .fraud-card .project-kicker { color: #9de6d5; }
         .rag-card .project-kicker { color: #a9c7ff; }
+        .fraud-feature { margin-top: 1.15rem; border-color: #3a716b; background: radial-gradient(ellipse at 94% 2%, #153a3a 0, transparent 56%), linear-gradient(145deg,#142122,#11101e); }
+        .fraud-feature:hover { border-color: #6bb8a7; }
+        .fraud-feature .feature-copy h3 { font-size: clamp(1.9rem, 4.4vw, 3.15rem); letter-spacing: -.05em; }
+        .fraud-feature .project-subtitle, .fraud-feature .project-kicker { color: #9de6d5; }
+        .fraud-feature .feature-visual { border-color: #365e5e; background: #0b1419; }
+        .fraud-feature .terminal-bar { background: #152629; border-color: #2d4749; color: #9de6d5; }
+        .fraud-feature .terminal-dots i { background: #79c3b4; }
+        .fraud-feature .pipeline li + li { border-color: #253a42; }
+        .fraud-feature .pipeline li > span, .fraud-feature .metric-value { color: #9de6d5; }
+        .fraud-feature .btn-primary { color: #0b2522; background: #9de6d5; }
+        .fraud-feature .tag { background: #1c3437; border-color: #365350; color: #c1e9df; }
+        .selected-grid > .rag-card { grid-column: 1 / -1; }
+
         .tag { font-size: .73rem; background: #282034; border-color: #443451; padding: .18rem .52rem; }
         .card-link { display: inline-block; font-size: .81rem; font-weight: 600; text-underline-offset: .22em; }
         .archive-header { display: flex; align-items: baseline; flex-wrap: wrap; gap: .35rem 1rem; margin: 2.35rem 0 .92rem; }
@@ -892,7 +905,7 @@
         <div class="section-label">Selected Work</div>
         <h2 class="section-title">Projects</h2>
     </div>
-    <article class="project-card featured-project" aria-labelledby="iteraml-title">
+        <article class="project-card featured-project" aria-labelledby="iteraml-title">
         <div class="feature-copy">
             <div class="project-kicker"><span>01 / FLAGSHIP PROJECT</span><span class="release-label">v2.0.0</span></div>
             <h3 id="iteraml-title">IteraML</h3>
@@ -987,18 +1000,40 @@
         </div>
     </article>
 
-    <div class="projects-grid selected-grid">
-        <article class="project-card selected-card fraud-card">
-            <div class="project-kicker">02 / STREAMING ML</div>
-            <h3>Real-Time Fraud Detection</h3>
-            <p>Built a Kafka and Spark pipeline that scores transactions with XGBoost, combines model scores with behavioral signals, and sends flagged cases for review.</p>
-            <div class="tags"><span class="tag">Kafka</span><span class="tag">PySpark</span><span class="tag">XGBoost</span><span class="tag">Redis</span></div>
-            <div class="metrics">
-                <div class="metric"><span class="metric-value">&lt;200 ms</span><span class="metric-label">Scoring latency</span></div>
-                <div class="metric"><span class="metric-value">6.3M</span><span class="metric-label">Simulated PaySim transactions</span></div>
+
+    <article class="project-card featured-project fraud-feature" aria-labelledby="fraud-title">
+        <div class="feature-copy">
+            <div class="project-kicker">STREAMING ML / BANKING SIMULATION</div>
+            <h3 id="fraud-title">UserBank</h3>
+            <p class="project-subtitle">Real-Time Fraud Detection System</p>
+            <p>An end-to-end banking simulation deployed on AWS EC2. Customers register with email verification, receive virtual funds, make UPI transfers or PIN-protected ATM withdrawals, and view persistent balances, transaction history and receipts. An admin portal exposes transaction decisions, ML scores and behavioral risk indicators.</p>
+            <p>A MongoDB pending ledger feeds Kafka and Spark Structured Streaming. XGBoost inference and independent Redis risk checks flag transactions for review; customers approve or reject them through HMAC-SHA256 signed email links or expiring portal OTPs. Unresolved transactions are automatically rejected after 15 minutes. Only approved transactions affect balances.</p>
+            <div class="tags"><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Flask</span><span class="tag">Gunicorn</span><span class="tag">Kafka</span><span class="tag">PySpark</span><span class="tag">XGBoost</span><span class="tag">Redis</span><span class="tag">MongoDB</span><span class="tag">Docker Compose</span><span class="tag">AWS EC2</span><span class="tag">Caddy</span></div>
+            <div class="card-actions">
+                <a class="btn btn-primary" href="https://userbank-retr0.duckdns.org/" target="_blank" rel="noopener noreferrer">Live Demo <span aria-hidden="true">↗</span></a>
+                <a class="btn btn-secondary" href="https://github.com/zayed-ansari/fraud-detection-system" target="_blank" rel="noopener noreferrer">View Code <span aria-hidden="true">↗</span></a>
             </div>
-            <a class="inline-link card-link" href="https://github.com/zayed-ansari/fraud-detection-system" target="_blank" rel="noopener noreferrer">View code <span aria-hidden="true">↗</span></a>
-        </article>
+            <p class="demo-note">Register with an email address to receive ₹1,00,000 in virtual funds. UPI transfers require two registered customer accounts. Educational simulation only: no real money or payment network.</p>
+        </div>
+        <div class="feature-visual">
+            <div class="terminal-bar"><span class="terminal-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>TRANSACTION FLOW</span></div>
+            <ol class="pipeline" aria-label="UserBank transaction workflow">
+                <li><span>01</span><div><strong>Customer Portal + Flask API</strong><small>Validate UPI or ATM requests and check available balance.</small></div></li>
+                <li><span>02</span><div><strong>MongoDB Pending Ledger + Kafka</strong><small>Record a pending transaction in integer paise before streaming the event.</small></div></li>
+                <li><span>03</span><div><strong>Spark + XGBoost + Redis</strong><small>Evaluate ML fraud probability and independent behavioral signals: velocity, spending, drain ratio, beneficiary history and unusual hours.</small></div></li>
+                <li><span>04</span><div><strong>Approve or Customer Review</strong><small>Approve low-risk transactions automatically; suspicious ones remain pending and trigger email or portal OTP verification.</small></div></li>
+                <li><span>05</span><div><strong>Resolve + Settle</strong><small>Apply the customer decision or reject after 15 minutes. Validate status to prevent repeated settlement.</small></div></li>
+                <li><span>06</span><div><strong>AWS EC2 Deployment</strong><small>All services run in Docker Compose; Caddy terminates HTTPS and internal service ports remain private.</small></div></li>
+            </ol>
+        </div>
+        <div class="metrics feature-metrics" aria-label="UserBank project highlights">
+            <div class="metric"><span class="metric-value">6.3M</span><span class="metric-label">PaySim source transactions</span></div>
+            <div class="metric"><span class="metric-value">0.86 / 1.00</span><span class="metric-label">Precision / recall</span><span class="metric-note">Offline baseline evaluation</span></div>
+            <div class="metric"><span class="metric-value">15 min</span><span class="metric-label">Automatic rejection timeout</span></div>
+        </div>
+    </article>
+
+    <div class="projects-grid selected-grid">
         <article class="project-card selected-card rag-card">
             <div class="project-kicker">03 / RETRIEVAL</div>
             <h3>Multi-Document RAG</h3>
@@ -1117,9 +1152,9 @@
             <div class="skill-card">
                 <h3><i class="fas fa-server"></i> Backend &amp; Data</h3>
                 <ul class="skill-list">
-                    <li>FastAPI &amp; Pydantic</li>
-                    <li>PostgreSQL</li>
-                    <li>Redis</li>
+                    <li>FastAPI, Flask &amp; Pydantic</li>
+                    <li>PostgreSQL &amp; MongoDB</li>
+                    <li>Redis, Kafka &amp; PySpark</li>
                 </ul>
             </div>
 
@@ -1127,8 +1162,8 @@
                 <h3><i class="fas fa-code"></i> Programming &amp; Tools</h3>
                 <ul class="skill-list">
                     <li>Python &amp; SQL</li>
-                    <li>Docker</li>
-                    <li>Azure</li>
+                    <li>Docker &amp; Docker Compose</li>
+                    <li>AWS EC2 &amp; Azure</li>
                     <li>Git &amp; Pytest</li>
                 </ul>
             </div>
